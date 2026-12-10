@@ -1,5 +1,6 @@
 package org.cuatrovientos.psp;
 
+
 public class Cine 
 {
     public static void main( String[] args )
@@ -8,5 +9,6 @@ public class Cine
     //arranca los hilos: taquilla
     //espera a que terminen
     //resultado
+
     }
 }
