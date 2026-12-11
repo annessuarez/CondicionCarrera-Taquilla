@@ -2,7 +2,7 @@ package org.cuatrovientos.psp;
 
 public class ConfiguracionDelCine {
 //parametros que se modifican para la simulacion
-    private static final int MS_CINE = 10;
+    private static final int MS_CINE = 10; //para ir más rapido en la demo
 
     public static final int NUM_TAQUILLAS = 2;
 
